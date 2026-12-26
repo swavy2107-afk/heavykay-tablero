@@ -1,0 +1,16 @@
+{
+  "name": "HeavyKay Studio",
+  "short_name": "HeavyKay",
+  "description": "Las cuatro redes de HeavyKay, al día.",
+  "lang": "es-MX",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1B1C1F",
+  "theme_color": "#26282C",
+  "icons": [
+    { "src": "icono-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icono-512-mascara.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
